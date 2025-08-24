@@ -1,0 +1,14 @@
+services:
+  jellyfin:
+    image: jellyfin/jellyfin
+    container_name: jellyfin
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Europe/London
+    ports:
+      - "8096:8096"
+    volumes:
+      - /e/learning/jellyfin_media_streaming/storage/config:/config
+      - /e/learning/jellyfin_media_streaming/storage/media:/media
+  #   restart: unless-stopp
