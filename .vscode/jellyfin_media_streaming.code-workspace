@@ -4,5 +4,16 @@
 			"path": ".."
 		}
   ],
-  "settings": {}
+  "settings": {},
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+     {
+      "name": "Flutter",
+      "type": "dart",
+      "request": "launch",
+      "program": "jelly_fin_app/lib/main.dart"
+     }
+    ]
+  }
 }
